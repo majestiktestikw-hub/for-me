@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-09-16T16:45:50.955496+00:00",
-    "accounts": {
-      "CandyLiri": 7019,
-      "EmilyLovelly": 1908,
-      "Tallnsmale": 1,
-      "TYNELL123": 3,
-      "TXQTCrys": 1,
-      "TWONOF2GZZ": 138,
-      "TWOKOO": 0,
-      "TRod2723": 6,
-      "TRUEBLUNTS": 1,
-      "TOYKEEPER": 1,
-      "TONYCOLE07": 2,
-      "maisiiejune": 2,
-      "CandyLiri_fan2": 4,
-      "CandyLiri_fan1": 32,
-      "maisyrar": 393,
-      "superman200003": 970,
-      "luveemmie": 8482,
-      "deftmoon": 122537,
-      "Irisscene": 103151,
-      "lllBlanca": 9238,
-      "Voulezju": 82677
-    }
-  },
-  {
     "timestamp": "2026-09-16T16:49:43.136529+00:00",
     "accounts": {
       "CandyLiri": 7019,
@@ -4185,6 +4159,27 @@
   },
   {
     "timestamp": "2026-12-31T04:30:26.367208+00:00",
+    "accounts": {
+      "CandyLiri": null,
+      "EmilyLovelly": null,
+      "Tallnsmale": null,
+      "TYNELL123": null,
+      "TXQTCrys": null,
+      "TWONOF2GZZ": null,
+      "TWOKOO": null,
+      "TRod2723": null,
+      "TRUEBLUNTS": null,
+      "TOYKEEPER": null,
+      "TONYCOLE07": null,
+      "maisiiejune": null,
+      "CandyLiri_fan2": null,
+      "CandyLiri_fan1": null,
+      "maisyrar": null,
+      "superman200003": null
+    }
+  },
+  {
+    "timestamp": "2026-12-31T19:17:19.871119+00:00",
     "accounts": {
       "CandyLiri": null,
       "EmilyLovelly": null,
