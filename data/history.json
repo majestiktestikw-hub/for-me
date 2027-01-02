@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-09-18T00:06:20.604124+00:00",
-    "accounts": {
-      "CandyLiri": 7019,
-      "EmilyLovelly": 2005,
-      "Tallnsmale": 2,
-      "TYNELL123": 5,
-      "TXQTCrys": 1,
-      "TWONOF2GZZ": 181,
-      "TWOKOO": 0,
-      "TRod2723": 7,
-      "TRUEBLUNTS": 1,
-      "TOYKEEPER": 1,
-      "TONYCOLE07": 2,
-      "maisiiejune": 2,
-      "CandyLiri_fan2": 18,
-      "CandyLiri_fan1": 74,
-      "maisyrar": 401,
-      "superman200003": 1408
-    }
-  },
-  {
     "timestamp": "2026-09-18T12:06:06.341353+00:00",
     "accounts": {
       "CandyLiri": 7032,
@@ -4180,6 +4159,27 @@
   },
   {
     "timestamp": "2027-01-02T04:14:08.353509+00:00",
+    "accounts": {
+      "CandyLiri": null,
+      "EmilyLovelly": null,
+      "Tallnsmale": null,
+      "TYNELL123": null,
+      "TXQTCrys": null,
+      "TWONOF2GZZ": null,
+      "TWOKOO": null,
+      "TRod2723": null,
+      "TRUEBLUNTS": null,
+      "TOYKEEPER": null,
+      "TONYCOLE07": null,
+      "maisiiejune": null,
+      "CandyLiri_fan2": null,
+      "CandyLiri_fan1": null,
+      "maisyrar": null,
+      "superman200003": null
+    }
+  },
+  {
+    "timestamp": "2027-01-02T17:43:46.534102+00:00",
     "accounts": {
       "CandyLiri": null,
       "EmilyLovelly": null,
